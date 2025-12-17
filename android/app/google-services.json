@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205361639128",
+    "project_id": "shodiyor-123",
+    "storage_bucket": "shodiyor-123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205361639128:android:c6b04738d4ab4faa4671ad",
+        "android_client_info": {
+          "package_name": "com.kutubxona"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkvBOdHJDk-p3iNf9InkGdGXVi3W9rfSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
